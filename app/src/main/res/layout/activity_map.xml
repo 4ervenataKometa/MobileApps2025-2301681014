@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Истинският контейнер за Google Maps картата -->
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/btnSaveCurrentLocation" />
+
+    <!-- Бутон за записване на текущата GPS локация -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSaveCurrentLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="16dp"
+        android:text="Запази текуща локация"
+        app:icon="@android:drawable/ic_menu_mylocation" />
+
+</RelativeLayout>
